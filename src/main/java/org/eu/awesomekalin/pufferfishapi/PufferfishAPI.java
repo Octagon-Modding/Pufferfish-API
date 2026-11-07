@@ -18,7 +18,7 @@ public class PufferfishAPI {
     }
 
     public static String getMinecraftVersion() {
-        return "26.3";
+        return "26.4";
     }
 
     public static String getModLoader() {

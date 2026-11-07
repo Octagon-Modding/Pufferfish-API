@@ -128,11 +128,6 @@ public class CustomChestBlock extends BaseEntityBlock {
         }
 
         @Override
-        public CompoundTag getUpdateTag(HolderLookup.Provider pRegistries) {
-            return saveWithoutMetadata(pRegistries);
-        }
-
-        @Override
         public Component getDisplayName() {
             return Component.literal(chestSettings.guiTextTranslatable);
         }

@@ -5,6 +5,7 @@ import org.eu.awesomekalin.pufferfishapi.holders.MenuRegistryHolder;
 import org.eu.awesomekalin.pufferfishapi.menus.ChestMenu;
 
 public class ChestSettings {
+    public final String name;
     public final int maxStackSize;
     public final String guiTextTranslatable;
     public final Identifier guiTexture;
@@ -19,6 +20,7 @@ public class ChestSettings {
     public final int inventoryTextY;
 
     public ChestSettings(
+            String name,
             int maxStackSize,
             String guiTextTranslatable,
             Identifier guiTexture,
@@ -32,6 +34,7 @@ public class ChestSettings {
             int inventoryTextX,
             int inventoryTextY
     ) {
+        this.name = name;
         this.maxStackSize = maxStackSize;
         this.guiTextTranslatable = guiTextTranslatable;
         this.guiTexture = guiTexture;

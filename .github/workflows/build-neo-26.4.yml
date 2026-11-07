@@ -1,5 +1,4 @@
-name: Build NeoForge 26.3
-
+name: Build NeoForge 26.4
 on: [push, pull_request]
 
 jobs:
@@ -33,4 +32,4 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           path: ./build/libs/*
-          name: Pufferfish API for NeoForge 26.3
+          name: Pufferfish API for NeoForge 26.4
