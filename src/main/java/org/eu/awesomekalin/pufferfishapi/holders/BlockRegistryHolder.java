@@ -14,7 +14,7 @@ public class BlockRegistryHolder {
     public final DeferredItem<BlockItem> dataItem;
     @Nullable public final Supplier<BlockEntityType<?>> dataBlockEntity;
 
-    public BlockRegistryHolder(DeferredBlock<Block> block, DeferredItem<BlockItem> item, Supplier<BlockEntityType<?>> blockEntity) {
+    public BlockRegistryHolder(DeferredBlock<Block> block, DeferredItem<BlockItem> item, @Nullable Supplier<BlockEntityType<?>> blockEntity) {
         data = block;
         dataItem = item;
         dataBlockEntity = blockEntity;
