@@ -10,11 +10,9 @@ import org.eu.awesomekalin.pufferfishapi.util.ChestSettings;
 import org.jetbrains.annotations.NotNull;
 
 public class ClientRegistry {
-    private final String modId;
     private final DeferredClientRegister.MenuScreen SCREENS;
 
     public ClientRegistry(String modId) {
-        this.modId = modId;
         SCREENS = new DeferredClientRegister.MenuScreen(modId);
     }
 
