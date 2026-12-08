@@ -1,4 +1,4 @@
-package org.eu.awesomekalin.pufferfishapi.registry;
+package org.eu.awesomekalin.pufferfishapi.registry.client;
 
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.neoforged.neoforge.client.registries.DeferredClientRegister;
@@ -9,10 +9,10 @@ import org.eu.awesomekalin.pufferfishapi.menus.ChestScreen;
 import org.eu.awesomekalin.pufferfishapi.util.ChestSettings;
 import org.jetbrains.annotations.NotNull;
 
-public class ClientRegistry {
+public class ScreenRegistry {
     private final DeferredClientRegister.MenuScreen SCREENS;
 
-    public ClientRegistry(String modId) {
+    public ScreenRegistry(String modId) {
         SCREENS = new DeferredClientRegister.MenuScreen(modId);
     }
 
